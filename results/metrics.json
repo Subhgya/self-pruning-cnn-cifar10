@@ -1,0 +1,9 @@
+{
+    "size_before": 545098,
+    "size_after": 545098,
+    "time_before": 1296.4508533477783,
+    "time_after": 12.458562850952148,
+    "train_accuracy": 0.80392,
+    "test_accuracy": 0.6386,
+    "sparsity": 0.0
+}
